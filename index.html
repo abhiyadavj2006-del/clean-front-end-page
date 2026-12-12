@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhi Yadav - Front-end Builder</title>
+<meta name="description" content="A clean, semantic, responsive front-end page built with HTML and CSS.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="#top">Abhi Yadav</a>
+<nav aria-label="Primary"><ul>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+<p class="eyebrow">Front-end builder</p>
+<h1 id="hero-title">Clean pages, built with meaning.</h1>
+<p>I build semantic, responsive and accessible front-end pages with HTML and CSS: structure first, then layout, then polish.</p>
+<a class="button" href="#projects">See my projects</a>
+</section>
+<section id="about" aria-labelledby="about-title">
+<h2 id="about-title">About</h2>
+<p>Every page starts with the right elements: header, nav, main, section and footer. CSS handles spacing, layout and colour with custom properties, Flexbox and Grid.</p>
+</section>
+<section id="projects" aria-labelledby="projects-title">
+<h2 id="projects-title">Projects</h2>
+<ul class="cards">
+<li><article><h3>Semantic layout</h3><p>Structure a browser, a screen reader and a teammate can all read.</p></article></li>
+<li><article><h3>Responsive grid</h3><p>Cards that reflow from one column on a phone to three on a desktop.</p></article></li>
+<li><article><h3>Accessible form</h3><p>Labelled inputs, real buttons and visible focus states.</p></article></li>
+</ul>
+</section>
+<section id="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">Contact</h2>
+<form action="#contact" method="get">
+<label for="name">Your name</label>
+<input id="name" name="name" type="text" autocomplete="name" required>
+<label for="email">Email</label>
+<input id="email" name="email" type="email" autocomplete="email" required>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="4" required></textarea>
+<button type="submit">Send message</button>
+</form>
+</section>
+</main>
+<footer><p>Built by Abhi Yadav with semantic HTML and modern CSS.</p></footer>
+</body>
+</html>
