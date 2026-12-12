@@ -1,0 +1,121 @@
+:root {
+  --color-bg: #faf7f2;
+  --color-text: #1c2430;
+  --color-muted: #5b6675;
+  --color-accent: #e4572e;
+  --color-card: #ffffff;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2) clamp(var(--space-2), 5vw, var(--space-4));
+}
+
+.brand { font-weight: 700; color: inherit; text-decoration: none; }
+
+nav ul {
+  display: flex;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a { color: var(--color-muted); text-decoration: none; }
+nav a:hover { color: var(--color-accent); }
+
+main {
+  width: min(68rem, 100% - 2rem);
+  margin-inline: auto;
+}
+
+section { padding-block: var(--space-4); }
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.1;
+  margin-block: var(--space-1) var(--space-2);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-accent);
+  font-weight: 700;
+  margin: 0;
+}
+
+.button, button[type="submit"] {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards article {
+  height: 100%;
+  padding: var(--space-3);
+  background: var(--color-card);
+  border: 1px solid #e7dfd3;
+  border-radius: var(--radius);
+}
+
+form { display: grid; gap: var(--space-1); max-width: 32rem; }
+label { font-weight: 600; margin-top: var(--space-2); }
+
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #c9c2b4;
+  border-radius: 8px;
+  font: inherit;
+  background: #ffffff;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+footer {
+  padding: var(--space-3) clamp(var(--space-2), 5vw, var(--space-4));
+  color: var(--color-muted);
+}
+
+@media (max-width: 40rem) {
+  .site-header { justify-content: center; text-align: center; }
+  section { padding-block: var(--space-3); }
+}
